@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dark Eagle - Fitness SaaS UI Starter Kit
 
-## Getting Started
+**Dark Eagle** is a premium, high-performance UI Starter Kit built with **Next.js 16 (App Router)** and **Tailwind CSS**. Designed explicitly for fitness entreprenuers and developers who want to ship a polished frontend in days, not months.
 
-First, run the development server:
+> **Important Notice:** This is a **UI Starter Kit**. Backend services, authentication logic, and payment processing integrations (Stripe) are **NOT** included. You must connect your own database and API services.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🚀 Features (UI Only)
+
+- **Next.js 16 App Router**: Modern architecture with Server Components.
+- **Tailwind CSS v4**: Fully styled with a custom theme and dark mode native.
+- **Marketing Pages**: 
+  - conversion-optimized Landing Page
+  - Features Section with dynamic constants
+  - Pricing Cards with monthly/annual toggles (UI)
+- **Dashboard UI**:
+  - Layout with Sidebar placeholder
+  - Empty State "Honesty Layer" for quick integration
+  - Responsive Tables and Cards
+- **Auth Layouts**:
+  - Login Page (UI)
+  - Register Page (UI)
+- **Strict TypeScript**: 100% typed codebase.
+
+## 📦 What's Included
+
+- Full Source Code (Next.js 16 / TypeScript)
+- All UI Components (`components/marketing`, `components/dashboard`, `components/ui`)
+- Configuration Files (`tailwind.config.ts`, `lib/config.ts`)
+- Mock Data Constants (`lib/constants.ts`)
+
+## ❌ What's NOT Included
+
+- Backend API / Database
+- Real User Authentication (NextAuth.js logic is stubbed)
+- Stripe Payment Processing (Active checkout)
+- Deployment Hosting
+
+---
+
+## 🛠 Installation
+
+1. **Clone the repository** (or unzip the package):
+   ```bash
+   git clone https://github.com/your-username/dark-eagle.git
+   cd dark-eagle
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 🎨 Customization configuration
+
+### Colors & Fonts
+Edit `tailwind.config.ts` to change the `primary` color or fonts.
+```ts
+colors: {
+    primary: "#00ff88", // Change this hex code
+}
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Site Meta
+Edit `lib/config.ts` to update the site title, description, and social links.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Pricing Plans
+Edit `lib/constants.ts` to modify pricing tiers and features.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
+This project is sold under a **Single Use** or **Extended** license depending on your purchase. 
+- You may NOT redistribute or resell this item as-is.
+- You may use this in a real end-product for yourself or a client.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*v1.0.0 - Initial Release*

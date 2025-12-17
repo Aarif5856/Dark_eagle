@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Eagle - Documentation</title>
+    <style>
+        :root {
+            --primary: #10b981;
+            --primary-dark: #059669;
+            --bg: #0a0a0a;
+            --surface: #171717;
+            --text: #e5e5e5;
+            --text-muted: #a3a3a3;
+            --border: #262626;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 40px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            background: linear-gradient(to right, #fff, #a3a3a3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .badge {
+            background: var(--primary);
+            color: #003322;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 40px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            color: white;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin-top: 25px;
+            color: white;
+        }
+
+        p,
+        ul,
+        ol {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        code {
+            background: var(--surface);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+            font-size: 0.9em;
+            color: white;
+            border: 1px solid var(--border);
+        }
+
+        pre {
+            background: var(--surface);
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+        }
+
+        pre code {
+            background: none;
+            padding: 0;
+            border: none;
+            color: #d4d4d4;
+        }
+
+        .file-tree {
+            font-family: monospace;
+            background: var(--surface);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .note {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .note strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <span class="badge">Next.js 16 Starter Kit</span>
+            <h1>Dark Eagle</h1>
+            <p>A premium, high-performance SaaS starter kit built with Next.js 16, Tailwind CSS, and TypeScript.</p>
+        </header>
+
+        <div class="note">
+            <strong>⚡ Quick Start</strong>
+            <p style="margin-bottom: 0;">Navigate to the project directory and run <code>npm install</code> then
+                <code>npm run dev</code>.</p>
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>Thank you for purchasing Dark Eagle. This template is designed to help you launch your SaaS product faster.
+            It includes a complete marketing landing page (Hero, Features, Pricing) and a protected dashboard layout,
+            all styled with a modern "dark mode" aesthetic.</p>
+
+        <h2>2. Requirements</h2>
+        <ul>
+            <li><strong>Node.js:</strong> v18.17.0 or higher</li>
+            <li><strong>Package Manager:</strong> npm, yarn, or pnpm</li>
+        </ul>
+
+        <h2>3. Installation</h2>
+        <p>Follow these steps to get your project running locally:</p>
+        <ol>
+            <li>Unzip the downloaded package.</li>
+            <li>Open your terminal and navigate to the project root.</li>
+            <li>Install dependencies:
+                <pre><code>npm install</code></pre>
+            </li>
+            <li>Start the development server:
+                <pre><code>npm run dev</code></pre>
+            </li>
+            <li>Open <a href="http://localhost:3000" target="_blank">http://localhost:3000</a> in your browser.</li>
+        </ol>
+
+        <h2>4. Project Structure</h2>
+        <div class="file-tree">
+            app/<br>
+            ├── (marketing)/ # Public pages (Landing, etc)<br>
+            ├── (auth)/ # Authentication layouts (Login/Register)<br>
+            ├── (dashboard)/ # App dashboard layouts<br>
+            ├── globals.css # Global styles & Tailwind directives<br>
+            ├── layout.tsx # Root layout<br>
+            <br>
+            components/<br>
+            ├── marketing/ # Landing page components (Hero, Pricing)<br>
+            ├── shared/ # Reusable UI components<br>
+            <br>
+            lib/<br>
+            ├── config.ts # Site configuration (Name, Links)<br>
+            ├── constants.ts # Data for pricing/features<br>
+            <br>
+            public/ # Static assets (images, icons)
+        </div>
+
+        <h2>5. Customization</h2>
+
+        <h3>Changing the Brand Name</h3>
+        <p>Go to <code>lib/config.ts</code> and update the <code>siteConfig</code> object:</p>
+        <pre><code>export const siteConfig = {
+    name: "My New App", // Updates Header, Footer, and Meta title
+    // ...
+};</code></pre>
+
+        <h3>Changing Colors</h3>
+        <p>Dark Eagle uses Tailwind CSS. You can customize the primary colors in <code>app/globals.css</code> or extend
+            the theme in <code>tailwind.config.ts</code>.</p>
+
+        <h3>Editing Content</h3>
+        <p>Pricing plans and Feature lists are driven by data files to keep the code clean. Edit
+            <code>lib/constants.ts</code> to update the pricing table and feature grid.</p>
+
+        <h2>6. Deployment</h2>
+        <p>This project is optimized for <strong>Vercel</strong>, the creators of Next.js.</p>
+        <ol>
+            <li>Push your code to a Git repository (GitHub, GitLab, etc).</li>
+            <li>Import the project into Vercel.</li>
+            <li>Vercel will automatically detect the Next.js framework. Click <strong>Deploy</strong>.</li>
+        </ol>
+        <p>You can also deploy to Netlify, Railway, or any host that supports Node.js.</p>
+
+        <h2>7. Sources & Credits</h2>
+        <ul>
+            <li><strong>Framework:</strong> Next.js 16 (App Router)</li>
+            <li><strong>Styling:</strong> Tailwind CSS</li>
+            <li><strong>Icons:</strong> Lucide React</li>
+            <li><strong>Animations:</strong> Framer Motion</li>
+        </ul>
+
+        <h2>8. Support</h2>
+        <p>If you have questions or need assistance, please contact us via the support tab on the marketplace where you
+            purchased this item.</p>
+
+        <footer>
+            <p>&copy; 2025 Dark Eagle. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>

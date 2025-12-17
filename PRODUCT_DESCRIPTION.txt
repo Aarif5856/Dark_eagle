@@ -1,0 +1,36 @@
+TITLE:
+Dark Eagle - Premium SaaS Starter Kit (Next.js 16 + Tailwind CSS)
+
+SHORT DESCRIPTION:
+Launch your next SaaS in record time with Dark Eagle. A premium, dark-mode-first UI starter kit built with Next.js 16, Tailwind CSS, and Framer Motion. Features a high-converting landing page, protected dashboard layout, and modern aesthetics.
+
+FULL DESCRIPTION:
+<h1>Dark Eagle - Next.js 16 SaaS UI Starter Kit</h1>
+<p><strong>Dark Eagle</strong> is the ultimate starting point for your next SaaS project. Designed for developers and entrepreneurs who value speed and aesthetics, this template gives you a polished, professional foundation right out of the box.</p>
+
+<p>Built with the latest <strong>Next.js 16 (App Router)</strong> and <strong>Tailwind CSS v4</strong>, Dark Eagle features a stunning dark mode aesthetic with emerald accents, glassmorphism effects, and butter-smooth animations.</p>
+
+<h2>🚀 Key Features</h2>
+<ul>
+    <li><strong>Modern Tech Stack:</strong> Next.js 16, React 19, Tailwind CSS v4, Framer Motion.</li>
+    <li><strong>Conversion-Ready Marketing:</strong> Includes a high-impact Hero section, dynamic Feature grids, and toggleable Pricing cards.</li>
+    <li><strong>SaaS Dashboard UI:</strong> A ready-to-use dashboard layout with sidebar navigation and responsive data tables.</li>
+    <li><strong>Authentication Pages:</strong> Beautifully designed Login and Register pages (UI Only).</li>
+    <li><strong>100% TypeScript:</strong> Fully typed codebase for fewer bugs and better developer experience.</li>
+    <li><strong>Easy Customization:</strong> Global configuration files for colors, fonts, and content.</li>
+</ul>
+
+<h2>📦 What You Get</h2>
+<ul>
+    <li>Full Source Code (Zip)</li>
+    <li>Documentation HTML</li>
+    <li>Free Updates</li>
+</ul>
+
+<h2>⚠️ Requirements</h2>
+<ul>
+    <li>Node.js 18+</li>
+    <li>Basic knowledge of React and Next.js</li>
+</ul>
+
+<p><em>Note: This is a UI Starter Kit. Backend logic, database connections, and payment processing are not included.</em></p>
